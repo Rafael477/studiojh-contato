@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f6efe4" />
+    <title>JH Fotografia</title>
+    <meta
+      name="description"
+      content="JH Fotografia - Estúdio fotográfico e gráfica. Sua ideia, nosso papel. Memórias que ficam."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Marcellus&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell" aria-label="Página de contato JH Fotografia">
+      <section class="profile-card">
+        <div class="silk silk-top" aria-hidden="true"></div>
+        <div class="silk silk-bottom" aria-hidden="true"></div>
+
+        <header class="brand">
+          <figure class="brand-seal">
+            <picture>
+              <source srcset="assets/jh-logo-tratada.webp" type="image/webp" />
+              <img
+                src="assets/jh-logo-tratada.png"
+                alt="Logo JH Fotografia - Estúdio Fotográfico e Gráfica"
+                width="900"
+                height="900"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </picture>
+          </figure>
+
+          <div class="headline">
+            <p>Sua ideia. <span>Nosso papel.</span></p>
+            <h1>Memórias que ficam.</h1>
+            <strong aria-hidden="true">♥</strong>
+          </div>
+        </header>
+
+        <nav class="links" aria-label="Links principais">
+          <button class="link-item" type="button" data-action="grafica">
+            <span class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M6 9h12l1 11H5L6 9Z" />
+                <path d="M9 9V7a3 3 0 0 1 6 0v2" />
+                <path d="M12 14c-2-3-6 1 0 5 6-4 2-8 0-5Z" />
+              </svg>
+            </span>
+            <span class="link-copy">
+              <span>Conheça nossa gráfica e Estúdio Fotográfico</span>
+              <small>Soluções em papelaria personalizada e fotos</small>
+            </span>
+            <span class="arrow" aria-hidden="true">›</span>
+          </button>
+
+          <button class="link-item" type="button" data-action="catalogo">
+            <span class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 5.5c3-.7 5.2-.2 8 1.7 2.8-1.9 5-2.4 8-1.7v14c-3-.7-5.2-.2-8 1.7-2.8-1.9-5-2.4-8-1.7v-14Z" />
+                <path d="M12 7.2v14M7 9h2M7 12h2M15 9h2M15 12h2" />
+              </svg>
+            </span>
+            <span class="link-copy">
+              <span>Catálogo de produtos</span>
+              <small>Veja todos os produtos disponíveis</small>
+            </span>
+            <span class="arrow" aria-hidden="true">›</span>
+          </button>
+
+          <button class="link-item" type="button" data-action="whatsapp">
+            <span class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M5.8 18.2A8.5 8.5 0 1 1 9 20.1L4 21l1.8-2.8Z" />
+                <path d="M9.4 8.3c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .5.4l.7 1.7c.1.3 0 .5-.2.7l-.5.6c.8 1.5 1.9 2.6 3.5 3.3l.6-.7c.2-.2.4-.3.7-.2l1.6.8c.3.1.4.3.4.6v.5c0 .3-.1.5-.4.7-.7.4-1.7.6-2.5.3-3.3-1-5.7-3.4-6.8-6.6-.3-.8.1-1.4.6-1.7Z" />
+              </svg>
+            </span>
+            <span class="link-copy">
+              <span>Fale conosco</span>
+              <small>Wpp: 21 99089-3048</small>
+            </span>
+            <span class="arrow" aria-hidden="true">›</span>
+          </button>
+
+          <button class="link-item" type="button" data-action="localizacao">
+            <span class="icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z" />
+                <circle cx="12" cy="9" r="2.5" />
+              </svg>
+            </span>
+            <span class="link-copy">
+              <span>Nossa localização</span>
+              <small>Rua Nossa Sr da Conceição 8 - Jardim Emília</small>
+            </span>
+            <span class="arrow" aria-hidden="true">›</span>
+          </button>
+        </nav>
+
+        <footer class="footer-note">
+          <address>
+            Rua Nossa Sr da Conceição 8 - Engenheiro Pedreira. Jardim Emília.
+          </address>
+        </footer>
+      </section>
+    </main>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <dialog class="media-modal" aria-labelledby="media-title">
+      <div class="modal-panel">
+        <div class="modal-header">
+          <div>
+            <span class="modal-kicker">JH Fotografia</span>
+            <h2 id="media-title">Catálogo</h2>
+            <p class="modal-description">Confira os detalhes do material.</p>
+          </div>
+
+          <button class="modal-close" type="button" aria-label="Fechar visualização">
+            ×
+          </button>
+        </div>
+
+        <div class="modal-media">
+          <button class="gallery-nav gallery-prev" type="button" aria-label="Imagem anterior">
+            ‹
+          </button>
+          <img src="" alt="" />
+          <button class="gallery-nav gallery-next" type="button" aria-label="Próxima imagem">
+            ›
+          </button>
+        </div>
+
+        <div class="modal-actions">
+          <span class="gallery-counter" aria-live="polite">1 de 1</span>
+          <a class="modal-primary" href="#" target="_blank" rel="noopener noreferrer">
+            Abrir imagem
+          </a>
+          <button class="modal-secondary" type="button">Fechar</button>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>

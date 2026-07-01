@@ -1,0 +1,4 @@
+.git
+.agents
+*.log
+node_modules
